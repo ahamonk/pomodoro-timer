@@ -1,0 +1,6 @@
+{
+  "name": "Pomodoro Timer",
+  "description": "A minimalistic dark mode Pomodoro timer with start, pause, and reset options.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
